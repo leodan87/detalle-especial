@@ -7,6 +7,7 @@
 <title>Un pequeño detalle 💜</title>
 <style>
 :root{color-scheme:light;--ink:#52366c;--purple:#8652b0;--soft:#f3e9fc}*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px;font-family:system-ui,-apple-system,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 12% 15%,#fff 0,transparent 40%),radial-gradient(ellipse at 90% 80%,#e2c9f5 0,transparent 55%),#f3e9fc;overflow-x:hidden}.card{position:relative;z-index:1;width:min(100%,430px);padding:36px 25px 30px;text-align:center;border:1px solid #ffffffd9;background:#ffffffb8;border-radius:30px;box-shadow:0 20px 65px #734a9b1c;backdrop-filter:blur(10px)}.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#9468ae;font-weight:650}.heart{width:112px;height:100px;margin:20px auto 9px;filter:drop-shadow(0 9px 14px #aa75cf55);animation:beat 2s ease-in-out infinite}.heart svg{width:100%;height:100%}h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(36px,9vw,48px);letter-spacing:-.045em;margin:10px 0 14px;line-height:1.08}p{font-size:16px;line-height:1.7;margin:0 auto 20px;max-width:330px;color:#69577b}.button{font:600 15px system-ui,sans-serif;color:#fff;background:linear-gradient(125deg,#9666bf,#7544a2);border:0;border-radius:99px;padding:15px 22px;cursor:pointer;box-shadow:0 8px 20px #8555aa35;transition:transform .2s;max-width:100%}.button:hover{transform:translateY(-2px)}.button:active{transform:scale(.98)}button:focus-visible{outline:3px solid #b58adb;outline-offset:4px}.note{font-size:12px;color:#9a83ad;margin-top:21px;letter-spacing:.02em}.reveal{display:none}.revealed .intro{display:none}.revealed .reveal{display:block;animation:appear .75s ease both}.message{font-family:Georgia,serif;font-size:21px;line-height:1.65;color:#583872}.signature{font-size:14px;color:#8b639f;margin:19px 0 8px}.reset{border:none;background:transparent;color:#8762a1;font:13px system-ui;cursor:pointer;padding:10px;text-decoration:underline;text-underline-offset:4px}.spark{position:fixed;pointer-events:none;color:#b48bd6;opacity:.55;font-size:var(--size);left:var(--x);top:var(--y);animation:float var(--duration) ease-in-out infinite alternate}.confetti{position:fixed;z-index:2;pointer-events:none;left:50%;top:44%;font-size:var(--size);color:var(--color);animation:burst 1.5s ease-out forwards}@keyframes beat{0%,100%{transform:scale(1)}35%{transform:scale(1.08)}55%{transform:scale(1.02)}70%{transform:scale(1.06)}}@keyframes float{to{transform:translateY(-17px) rotate(14deg)}}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes burst{0%{opacity:1;transform:translate(-50%,-50%) scale(.5)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--rot)) scale(1.15)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.confetti{display:none}}@media(max-height:550px){.card{padding:22px}.heart{width:80px;height:70px;margin:12px auto}}
+.music{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid #ddc6ed;background:#f9f2ff;color:#79519a;padding:9px 15px;border-radius:99px;font:500 13px system-ui,sans-serif;cursor:pointer;margin:4px auto 8px}.music:hover{background:#f0e1fb}.music:disabled{opacity:.6;cursor:default}.music-row{margin-top:10px}.music-status{font-size:11px;color:#967ba9;margin:0 auto 5px}
 </style>
 </head>
 <body>
@@ -15,7 +16,7 @@
 <div class="eyebrow">Un pequeño detalle</div>
 <div class="heart" aria-hidden="true"><svg viewBox="0 0 120 110"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d4a9ee"/><stop offset="1" stop-color="#8650b5"/></linearGradient></defs><path fill="url(#g)" d="M60 99C46 87 8 62 8 35 8 8 42 0 60 27 78 0 112 8 112 35 112 62 74 87 60 99Z"/><path d="M23 32Q28 17 42 22" fill="none" stroke="#fff" opacity=".56" stroke-width="5" stroke-linecap="round"/></svg></div>
 <section class="intro"><h1>Para Samantha</h1><p>Algo pequeñito, en tus colores favoritos, para alegrarte un ratito el día.</p><button class="button" id="open" type="button">Tengo algo bonito para ti 💜</button><div class="note">Toca el botón para descubrirlo</div></section>
-<section class="reveal" id="reveal" aria-live="polite"><h1 tabindex="-1" id="heading">Qué bonito coincidir.</h1><p class="message">De tantas casualidades que tiene la vida, qué bonita fue la de coincidir con usted. Sin imaginarlo, nuestras conversaciones se han convertido en uno de mis momentos favoritos del día, y me encanta que sea así. 💜</p><p class="signature">Un detallito de Leo, para sacarte una sonrisa.</p><button class="reset" id="reset" type="button">Volver al inicio</button></section>
+<section class="reveal" id="reveal" aria-live="polite"><h1 tabindex="-1" id="heading">Qué bonito coincidir.</h1><p class="message">De tantas casualidades que tiene la vida, qué bonita fue la de coincidir con usted. Sin imaginarlo, nuestras conversaciones se han convertido en uno de mis momentos favoritos del día, y me encanta que sea así. 💜</p><p class="signature">Un detallito de Leo, para sacarte una sonrisa.</p><div class="music-row"><button class="music" id="music" type="button" aria-pressed="false">🎵 Escuchar música</button><p class="music-status" id="music-status" aria-live="polite">La música es opcional.</p></div><button class="reset" id="reset" type="button">Volver al inicio</button></section>
 </main>
 <script>
 const decor=document.getElementById('decor');
@@ -23,6 +24,79 @@ const decor=document.getElementById('decor');
 const card=document.getElementById('card'),open=document.getElementById('open');
 open.addEventListener('click',()=>{card.classList.add('revealed');document.getElementById('heading').focus({preventScroll:true});if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;for(let i=0;i<24;i++){const p=document.createElement('span');p.className='confetti';p.setAttribute('aria-hidden','true');p.textContent=i%2?'♡':'✦';let a=i*Math.PI*2/24,r=85+Math.random()*145;p.style.cssText=`--dx:${Math.cos(a)*r}px;--dy:${Math.sin(a)*r}px;--rot:${i*19}deg;--size:${12+Math.random()*15}px;--color:${['#b17bd5','#8955af','#d2ade8'][i%3]}`;document.body.appendChild(p);p.addEventListener('animationend',()=>p.remove(),{once:true})}});
 document.getElementById('reset').addEventListener('click',()=>{card.classList.remove('revealed');open.focus()});
+
+/* Original instrumental melody: soft synthesized piano, no external audio. */
+const musicBtn=document.getElementById('music'), musicStatus=document.getElementById('music-status');
+let audio=null, output=null, playing=false, starting=false, timer=null, next=0, bar=0, generation=0;
+const beat=.78;
+const score=[
+ {ch:[60,64,67,71],bass:48,mel:[[0,76,1.45],[2,79,.8],[3,76,.85]]},
+ {ch:[59,62,67,69],bass:47,mel:[[0,74,1.65],[2,71,.85],[3,74,.85]]},
+ {ch:[57,60,64,67],bass:45,mel:[[0,72,1.5],[2,76,.8],[3,79,.8]]},
+ {ch:[53,60,64,69],bass:41,mel:[[0,77,1.7],[2,76,.8],[3,72,.85]]},
+ {ch:[60,64,67,74],bass:48,mel:[[0,76,.9],[1,79,.85],[2,81,1.75]]},
+ {ch:[55,59,62,69],bass:43,mel:[[0,79,1.5],[2,74,.8],[3,71,.8]]},
+ {ch:[53,57,60,64],bass:41,mel:[[0,72,.85],[1,76,.85],[2,77,1.65]]},
+ {ch:[55,60,64,67],bass:48,mel:[[0,76,1],[1.5,74,.9],[2.5,72,1.35]]}
+];
+function piano(note,time,length,volume){
+ const hz=440*Math.pow(2,(note-69)/12);
+ const envelope=audio.createGain();
+ envelope.gain.setValueAtTime(.0001,time);
+ envelope.gain.exponentialRampToValueAtTime(volume,time+.018);
+ envelope.gain.exponentialRampToValueAtTime(volume*.19,time+.23);
+ envelope.gain.exponentialRampToValueAtTime(.0001,time+Math.max(.35,length)+.45);
+ envelope.connect(output);
+ [[1,1],[2,.23],[3,.07]].forEach(([ratio,level])=>{
+  const osc=audio.createOscillator(), partial=audio.createGain();
+  osc.type='sine';osc.frequency.value=hz*ratio;
+  partial.gain.value=level;osc.connect(partial);partial.connect(envelope);
+  osc.start(time);osc.stop(time+Math.max(.35,length)+.47);
+  osc.onended=()=>{osc.disconnect();partial.disconnect()};
+ });
+}
+function scheduleBar(t,index){
+ const s=score[index%score.length];
+ piano(s.bass,t,2.25,.065);
+ [0,1,2,1,3,2,1,2].forEach((n,i)=>piano(s.ch[n],t+i*beat/2,.55,.034));
+ s.mel.forEach(([offset,n,length])=>piano(n,t+offset*beat,length*beat,.085));
+}
+function scheduler(){
+ if(!playing||!audio)return;
+ while(next<audio.currentTime+.3){scheduleBar(next,bar++);next+=4*beat}
+}
+function labelMusic(){
+ musicBtn.textContent=playing?'🔇 Silenciar música':'🎵 Escuchar música';
+ musicBtn.setAttribute('aria-pressed',String(playing));
+ musicStatus.textContent=playing?'Una melodía suave para acompañar este momento.':'La música es opcional.';
+}
+async function startMusic(){
+ if(playing||starting)return;
+ starting=true;const token=++generation;
+ try{
+  const AudioCtx=window.AudioContext||window.webkitAudioContext;
+  if(!AudioCtx)throw Error('Audio no disponible');
+  if(!audio)audio=new AudioCtx();
+  if(audio.state!=='running')await audio.resume();
+  if(token!==generation)return;
+  output=audio.createGain();output.gain.value=.55;output.connect(audio.destination);
+  playing=true;bar=0;next=audio.currentTime+.045;scheduler();
+  timer=setInterval(scheduler,90);labelMusic();
+ }catch(e){musicStatus.textContent='No se pudo reproducir. Puedes volver a intentarlo.'}
+ finally{starting=false}
+}
+function stopMusic(){
+ generation++;
+ playing=false;
+ if(timer!==null){clearInterval(timer);timer=null}
+ if(output&&audio){const old=output;old.gain.setTargetAtTime(0,audio.currentTime,.035);setTimeout(()=>old.disconnect(),180);output=null}
+ labelMusic();
+}
+musicBtn.addEventListener('click',()=>{if(playing||starting)stopMusic();else startMusic()});
+open.addEventListener('click',startMusic);
+document.getElementById('reset').addEventListener('click',stopMusic);
+window.addEventListener('pagehide',stopMusic);
+
 </script>
 </body>
 </html>
